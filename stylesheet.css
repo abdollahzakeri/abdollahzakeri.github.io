@@ -131,3 +131,33 @@ span.highlight {
 }
 cite {
 }
+
+/* News */
+.news {
+  max-height: 320px;
+  overflow-y: auto;
+  padding-right: 8px;
+  margin-top: 8px;
+}
+.news ul {
+  list-style: none;
+  padding-left: 0;
+  margin: 0;
+}
+.news li {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 9px;
+  line-height: 1.45;
+  font-family: 'Lato', Verdana, Helvetica, sans-serif;
+  font-size: 14px;
+}
+.news .news-date {
+  flex: 0 0 68px;
+  font-weight: 700;
+  color: #444;
+}
+@media (max-width: 600px) {
+  .news li { flex-direction: column; gap: 2px; }
+  .news .news-date { flex-basis: auto; }
+}
